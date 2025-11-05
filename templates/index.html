@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Python Fullstack Demo By Naseer</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Notes App</h1>
+
+    <div id="auth">
+      <h2>Register</h2>
+      <input id="reg_user" placeholder="username" /><input id="reg_pass" placeholder="password" type="password"/>
+      <button id="btn_register">Register</button>
+
+      <h2>Login</h2>
+      <input id="login_user" placeholder="username" /><input id="login_pass" placeholder="password" type="password"/>
+      <button id="btn_login">Login</button>
+    </div>
+
+    <div id="app" style="display:none;">
+      <button id="btn_logout">Logout</button>
+      <h2>Create Note</h2>
+      <input id="note_title" placeholder="title" /><br/>
+      <textarea id="note_content" placeholder="content"></textarea><br/>
+      <button id="btn_create">Create</button>
+
+      <h2>Your Notes</h2>
+      <div id="notes"></div>
+    </div>
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
